@@ -13,3 +13,13 @@ In order to find an HTML element xpath in a second, do the following:
 - right click the element > Inspect
 - right clic on the element code > Copy > Copy xpath
 - for robot framework, if XPath is complex, it must start with "xpath=", else if this is just an id, it could be defined as id=myidentifier
+
+
+### IntelliJ Community Edition
+Add following plugins (File Settings/Plugins):
+- IntelliBot
+- Robot Plugin (sometime buggy..)
+- Python Community Edition
+
+Define Python SDK
+- right click on project / Module settings / Platform Settings / SDK's / + Python SDK
