@@ -16,10 +16,25 @@ In order to find an HTML element xpath in a second, do the following:
 
 
 ### IntelliJ Community Edition
-Add following plugins (File Settings/Plugins):
+
+Add following **plugins** (File Settings/Plugins):
 - IntelliBot
 - Robot Plugin (sometime buggy..)
 - Python Community Edition
 
-Define Python SDK
+Define **Python SDK **:
+
 - right click on project / Module settings / Platform Settings / SDK's / + Python SDK
+
+**Run tests**
+
+If you have git bash installed:
+- create a `Bash configuration' with following attributes:
+
+> Name: test win
+
+> Script: tests.win.sh
+
+> Interpreter path: C:\Programmes\Git\bin\bash.exe
+
+> Working directory: C:\MyWORK\geokrety-website-qa
