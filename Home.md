@@ -1,0 +1,14 @@
+Welcome to the geokrety-website-qa wiki!
+
+## Good Practices
+- put HTML element locator into `functions/ComponentsLocator.robot`
+- put each page related function into `functions/PageMYPAGE.robot`
+- put common functions into `functions/FunctionsGlobal.robot`
+
+
+## Tips
+### Components locator > determine XPath
+In order to find an HTML element xpath in a second, do the following:
+- open the page in google chrome browser
+- right click the element > Inspect
+- right clic on the element code > Copy > Copy xpath
