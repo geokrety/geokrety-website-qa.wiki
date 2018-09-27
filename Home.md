@@ -26,6 +26,10 @@ Define **Python SDK **:
 
 - right click on project / Module settings / Platform Settings / SDK's / + Python SDK
 
+Limitations:
+
+- seems without ultimate edition, robot framework plugin is unable to detect Selenium based primitive. But able to detect user function.
+
 **Run tests**
 
 If you have git bash installed:
