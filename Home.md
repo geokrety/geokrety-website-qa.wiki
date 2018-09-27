@@ -12,3 +12,4 @@ In order to find an HTML element xpath in a second, do the following:
 - open the page in google chrome browser
 - right click the element > Inspect
 - right clic on the element code > Copy > Copy xpath
+- for robot framework, if XPath is complex, it must start with "xpath=", else if this is just an id, it could be defined as id=myidentifier
