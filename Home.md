@@ -44,7 +44,7 @@ If you have git bash installed:
 
 ````
   Name: test win
-  Script: tests.win.sh
+  Script: scripts/runTests.sh
   Interpreter path: C:\Programmes\Git\bin\bash.exe
   Working directory: C:\MyWORK\geokrety-website-qa
 ````
