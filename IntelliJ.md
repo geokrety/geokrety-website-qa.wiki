@@ -20,7 +20,7 @@ Limitations:
 ## Run tests
 
 If you have git bash installed:
-- create a `Bash configuration' with following attributes:
+- create a `Bash configuration` with following attributes:
 
 ````
   Name: test win
